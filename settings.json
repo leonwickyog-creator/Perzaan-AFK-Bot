@@ -6,15 +6,15 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
-    "version": "1.21.1"
+    "ip": "ufc23F.aternos.me",
+    "port": 18939,
+    "version": "26.4.1"
   },
   "position": {
     "enabled": true,
-    "x": 0,
-    "y": 100,
-    "z": 0
+    "x": -1216,300
+    "y": 6700000,
+    "z": 519,700
   },
   "utils": {
     "auto-auth": {
